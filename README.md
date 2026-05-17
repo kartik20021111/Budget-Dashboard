@@ -2,7 +2,7 @@
 
 A free, fully customisable personal finance dashboard built with plain HTML and JavaScript. No server, no account, no subscription — just download and open in any browser.
 
-🔗 **[Live Demo →](https://yourusername.github.io/budget-dashboard)**
+🔗 **[Live Demo →](https://kartik20021111.github.io/Budget-Dashboard/)**
 
 ---
 
